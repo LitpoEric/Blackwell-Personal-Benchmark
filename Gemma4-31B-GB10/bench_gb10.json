@@ -1,0 +1,57 @@
+{
+  "target": "http://192.168.2.88:11434/api/generate",
+  "model": "gemma4-queen-31b",
+  "rounds_per_bucket": 25,
+  "buckets": {
+    "short": {
+      "rounds": 25,
+      "avg_prompt_tokens": 23.6,
+      "avg_gen_tokens": 95.9,
+      "prompt_rate_mean": 77.76,
+      "gen_rate_mean": 5.73,
+      "gen_rate_median": 5.9,
+      "gen_rate_p95": 6.1,
+      "gen_rate_min": 4.18,
+      "gen_rate_max": 6.13
+    },
+    "medium": {
+      "rounds": 25,
+      "avg_prompt_tokens": 27.6,
+      "avg_gen_tokens": 300,
+      "prompt_rate_mean": 124.48,
+      "gen_rate_mean": 6.0,
+      "gen_rate_median": 6.04,
+      "gen_rate_p95": 6.04,
+      "gen_rate_min": 5.06,
+      "gen_rate_max": 6.04
+    },
+    "long": {
+      "rounds": 25,
+      "avg_prompt_tokens": 46.8,
+      "avg_gen_tokens": 600,
+      "prompt_rate_mean": 186.19,
+      "gen_rate_mean": 6.01,
+      "gen_rate_median": 6.17,
+      "gen_rate_p95": 6.17,
+      "gen_rate_min": 4.86,
+      "gen_rate_max": 6.17
+    },
+    "xlong": {
+      "rounds": 25,
+      "avg_prompt_tokens": 55.8,
+      "avg_gen_tokens": 1200,
+      "prompt_rate_mean": 255.37,
+      "gen_rate_mean": 6.03,
+      "gen_rate_median": 6.1,
+      "gen_rate_p95": 6.11,
+      "gen_rate_min": 5.57,
+      "gen_rate_max": 6.13
+    }
+  },
+  "overall": {
+    "gen_rate_mean": 5.94,
+    "gen_rate_median": 6.04,
+    "gen_rate_min": 4.18,
+    "gen_rate_max": 6.17
+  }
+}
