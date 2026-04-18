@@ -1,0 +1,56 @@
+{
+  "power_watts": 500,
+  "rounds_per_bucket": 15,
+  "buckets": {
+    "short": {
+      "rounds": 15,
+      "avg_prompt_tokens": 23.6,
+      "avg_gen_tokens": 96.6,
+      "prompt_rate_mean": 684.35,
+      "gen_rate_mean": 40.97,
+      "gen_rate_median": 41.0,
+      "gen_rate_p95": 41.02,
+      "gen_rate_min": 40.86,
+      "gen_rate_max": 41.03
+    },
+    "medium": {
+      "rounds": 15,
+      "avg_prompt_tokens": 27.6,
+      "avg_gen_tokens": 300,
+      "prompt_rate_mean": 782.97,
+      "gen_rate_mean": 40.6,
+      "gen_rate_median": 40.6,
+      "gen_rate_p95": 40.64,
+      "gen_rate_min": 40.54,
+      "gen_rate_max": 40.67
+    },
+    "long": {
+      "rounds": 15,
+      "avg_prompt_tokens": 46.8,
+      "avg_gen_tokens": 600,
+      "prompt_rate_mean": 1208.68,
+      "gen_rate_mean": 40.44,
+      "gen_rate_median": 40.44,
+      "gen_rate_p95": 40.47,
+      "gen_rate_min": 40.41,
+      "gen_rate_max": 40.47
+    },
+    "xlong": {
+      "rounds": 15,
+      "avg_prompt_tokens": 55.8,
+      "avg_gen_tokens": 1200,
+      "prompt_rate_mean": 1407.88,
+      "gen_rate_mean": 40.2,
+      "gen_rate_median": 40.2,
+      "gen_rate_p95": 40.22,
+      "gen_rate_min": 40.17,
+      "gen_rate_max": 40.23
+    }
+  },
+  "overall": {
+    "gen_rate_mean": 40.55,
+    "gen_rate_median": 40.5,
+    "gen_rate_min": 40.17,
+    "gen_rate_max": 41.03
+  }
+}
